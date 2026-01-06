@@ -1,20 +1,34 @@
 #include<bits/stdc++.h>
 using namespace std;
-//write a user defined function to find first N prime numbers;
-//the function should be named like : youname_yourid;
 
-/*
-example:
+// user defined function to find first N prime numbers
+// rename this function as: yourname_yourid
+void yourname_yourid(int n){
+    int count = 0;
+    int num = 2;
 
-void nishat_90(int n){
-//your code here;
+    while(count < n){
+        bool isPrime = true;
+
+        for(int i = 2; i * i <= num; i++){
+            if(num % i == 0){
+                isPrime = false;
+                break;
+            }
+        }
+            count++;
+        }
+        num++;
+    }
+    cout << endl;
 }
-*/
 
 int main(){
-
-
     int n;
-    cout<<"Enter the number n"<<endl;
-    cin>>n;
+    cout << "Enter the number n" << endl;
+    cin >> n;
+
+    yourname_yourid(n);
+
+    return 0;
 }
